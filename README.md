@@ -1,5 +1,7 @@
 # VL.OpenStreetMap
 
+> **No longer maintained, archived in December 2026.** It was never published on nuget.org, so the install command below does not work; it is for vvvv gamma 7.x and has not been moved to vvvv 8.0. To get OpenStreetMap data into vvvv, export GeoJSON from [overpass turbo](https://overpass-turbo.eu) and read it with [VL.NetTopologySuite.GeoJSON](https://github.com/rednotfound/VL.NetTopologySuite.GeoJSON).
+
 OpenStreetMap data for vvvv gamma, as [NetTopologySuite](https://github.com/NetTopologySuite/NetTopologySuite) features:
 
 * Buildings, roads, water, parks, shops: ask the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) by preset, by tag, or around a place
